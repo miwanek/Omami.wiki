@@ -45,7 +45,7 @@ Istnieje szereg adnotacji pozwalających określić kiedy jakaś autokonfiguracj
 - `@ConditionalOnClass` autokonfiguracja zostanie odpalona tylko, gdy jakaś klasa jest na classpath(czyli zazwyczaj gdzieś w zależnościach projektu)
 - `@ConditionalOnBean` autokonfiguracja zostanie odpalona tylko jeśli w kontekście Springowym mamy już danego beana
 - `@ConditionalOnProperty` oczekujemy, że dane property(np. `spring.datasource.driverClassName`) będzie miało określoną wartość
-- `@ConditionalOnWebApplication` zezwalamy na autkonfigurację tylko jeśli jest to aplikacja webowa
+- `@ConditionalOnWebApplication` zezwalamy na autokonfigurację tylko jeśli jest to aplikacja webowa
 
 Aby autokonfiguracja została odpalona muszą zostać spełnione wszystkie jej warunki.
 
