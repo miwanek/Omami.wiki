@@ -16,7 +16,7 @@ Poza najważniejszym i najbardziej znanym elementem, framework ułatwia między 
 ### Czym NIE jest Spring Framework?
 ***
 
-Wiele osób w początkowej styczności z szeroko pojętym ekosystemem Springowym gubi się w natłoku pojęć. Często zaczynamy naszą przygodę z nim od wygenerowania projektu w [Spring Initializr](https://start.spring.io/). Parę kliknięć i bach mamy działający serwer, na który możemy wysyłać już zapytania HTTP. Jest to jednak zasługa innego projektu z rodziny Spring, znanego jako Spring Boot. O ile Spring Framework udostępnia nam potężne narzędzia i możliwości konfigurowania aplikacji, to nie robi jednak nic za nas. W tym momencie wkracza jednak Spring Boot, który przygotowuje dla nas bazowe konfiguracje dla niezbędnych dla naszej aplikacji elementów.
+Wiele osób w początkowej styczności z szeroko pojętym ekosystemem Springowym gubi się w natłoku pojęć. Często zaczynamy naszą przygodę z nim od wygenerowania projektu w [Spring Initializr](https://start.spring.io/). Parę kliknięć i bach mamy działający serwer, na który możemy wysyłać już zapytania HTTP. Jest to jednak zasługa innego projektu z rodziny Spring, znanego jako Spring Boot. O ile Spring Framework udostępnia nam potężne narzędzia i możliwości konfigurowania aplikacji, to nie robi jednak niczego za nas. W tym momencie wkracza jednak Spring Boot, który przygotowuje dla nas bazowe konfiguracje dla niezbędnych dla naszej aplikacji elementów.
 
 Ekosystem Springa jest bardzo złożony i składa się z wielu niemal niezależnych projektów. Na grafice poniżej każdy symbol reprezentuje inny projekt Springa, a te przecież mogą składać się z wielu podprojektów !
 
