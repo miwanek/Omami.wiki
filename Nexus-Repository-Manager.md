@@ -1,0 +1,6 @@
+### Sonatype Nexus Repository Manager
+***
+
+Wytwarzanie aplikacji potrafi być bardzo złożonym procesem, nad którym pracują liczne zespoły deweloperów. Projekt może wykorzystywać wiele plików źródłowych, bibliotek czy pluginów, często pochodzących ze źródeł zewnętrznych. W celu łatwiejszego zarządzania setkami plików są one zbierane w komponenty, tj. artefakty. Aby każdy z deweloperów miał dostęp do wykorzystywanych w projekcie artefaktów w odpowiedniej wersji, są one utrzymywane w specjalnym binarnym repozytorium, analogicznie jak system kontroli wersji przechowuje pliki źródłowe projektu i ich kolejne wersje. Dodatkowo repozytorium to pozwala na zarządzanie artefaktami, sprawdzanie ich licencji czy wyświetlanie informacji o ich bezpieczeństwie. Przykłady narzędzi dostarczających takich funkcjonalności to m.in. Inedo ProGet, Apache Archiva i Sonatype Nexus.
+
+Nexus Repository Manager cachuje artefakty lokalnie na dysku, co pozwala na swobodną pracę deweloperów bez obaw, że przestaną mieć możliwość pobierania artefaktów z zewnątrz bądź że wykorzystywane przez nich artefakty przestaną być dostępne w sieci.
