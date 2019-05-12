@@ -1,4 +1,4 @@
-<h1> Krótkie wprowadzenie</h1>
+<h2> Krótkie wprowadzenie</h2>
 
 
 Wybór odpowiedniego narzędzia jest pierwszym krokiem w tworzeniu frontendu aplikacji webowej. Każdy programista wie jak ważny jest wybór odpowiedniego frameworku czy biblioteki. Ze względu na to, że frameworki narzucają określony szkielet do budowy aplikacji istotnym jest jasne rozumienie całej struktury projektu jeszcze przed początkiem budowania aplikacji. 
