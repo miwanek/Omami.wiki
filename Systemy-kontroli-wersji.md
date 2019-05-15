@@ -22,7 +22,7 @@ Założeniem lokalnych systemów kontroli wersji jest to, że wszelkie zmiany, k
 
 ### Scentralizowane systemy kontroli wersji
 ***
-Scentralizowane systemy kontroli wersji pozbywają się jednej kluczowej wady systemów lokalnych - repozytorium przechowywane jest na dostępnym dla wielu osób serwerze, a więc umożliwia to współpracę między deweloperami, którzy mogą dzięki temu współpracować wspólnie nad tymi samymi plikami.
+Scentralizowane systemy kontroli wersji pozbywają się jednej kluczowej wady systemów lokalnych - repozytorium przechowywane jest na dostępnym dla wielu osób serwerze, a więc umożliwia to współpracę między deweloperami, którzy mogą dzięki temu razem pracować nad tymi samymi plikami.
 
 
 ### Rozproszone systemy kontroli wersji
